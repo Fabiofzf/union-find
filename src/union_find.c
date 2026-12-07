@@ -1,0 +1,55 @@
+#include "union_find.h"
+
+#include <stdint.h>
+#include <stdlib.h>
+
+struct UnionFind {
+    int quantidade;
+    int grupos;
+    int *pais;
+    int *tamanhos;
+};
+
+UnionFind *uf_criar(int quantidade)
+{
+    if (quantidade < 0 || (uintmax_t)quantidade > SIZE_MAX / sizeof(int)) {
+        return NULL;
+    }
+
+    UnionFind *uf = malloc(sizeof *uf);
+    if (uf == NULL) {
+        return NULL;
+    }
+
+    uf->quantidade = quantidade;
+    uf->grupos = quantidade;
+    uf->pais = NULL;
+    uf->tamanhos = NULL;
+
+    if (quantidade == 0) {
+        return uf;
+    }
+
+    uf->pais = malloc((size_t)quantidade * sizeof *uf->pais);
+    uf->tamanhos = malloc((size_t)quantidade * sizeof *uf->tamanhos);
+    if (uf->pais == NULL || uf->tamanhos == NULL) {
+        uf_destruir(uf);
+        return NULL;
+    }
+
+    for (int elemento = 0; elemento < quantidade; elemento++) {
+        uf->pais[elemento] = elemento;
+        uf->tamanhos[elemento] = 1;
+    }
+
+    return uf;
+}
+
+void uf_destruir(UnionFind *uf)
+{
+    if (uf != NULL) {
+        free(uf->pais);
+        free(uf->tamanhos);
+        free(uf);
+    }
+}
