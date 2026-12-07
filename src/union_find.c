@@ -53,3 +53,23 @@ void uf_destruir(UnionFind *uf)
         free(uf);
     }
 }
+
+int uf_find(UnionFind *uf, int elemento)
+{
+    if (uf == NULL || elemento < 0 || elemento >= uf->quantidade) {
+        return -1;
+    }
+
+    int raiz = elemento;
+    while (uf->pais[raiz] != raiz) {
+        raiz = uf->pais[raiz];
+    }
+
+    while (elemento != raiz) {
+        int pai = uf->pais[elemento];
+        uf->pais[elemento] = raiz;
+        elemento = pai;
+    }
+
+    return raiz;
+}
