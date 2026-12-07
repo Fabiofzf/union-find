@@ -1,0 +1,34 @@
+Quantos elementos deseja criar? 
+Os elementos são numerados de 0 a 7
+
+Quantas ligações deseja realizar? 
+LIGAÇÕES:
+
+Digite dois elementos separados por espaço (Ex.: 0 1):
+
+Ligação 1 de 5: Grupos restantes: 7
+
+Ligação 2 de 5: Grupos restantes: 6
+
+Ligação 3 de 5: Grupos restantes: 5
+
+Ligação 4 de 5: Grupos restantes: 4
+
+Ligação 5 de 5: Os elementos já pertencem ao mesmo grupo
+Grupos restantes: 4
+
+CONSULTAS:
+
+Quantas consultas deseja realizar? 
+Digite dois elementos para verificar a conectividade
+
+Consulta 1 de 3: Resultado: Conectados
+
+Consulta 2 de 3: Resultado: Não conectados
+
+Consulta 3 de 3: Resultado: Não conectados
+
+Total de elementos: 8
+Total de grupos: 4
+
+Programa finalizado

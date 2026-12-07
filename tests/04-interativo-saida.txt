@@ -1,0 +1,72 @@
+Quantos elementos deseja criar? Quantidade inválida,digite um número inteiro não negativo
+
+Quantos elementos deseja criar? Entrada inválida,digite um número inteiro
+
+Quantos elementos deseja criar? Entrada inválida,digite apenas números inteiros
+
+Quantos elementos deseja criar? Entrada inválida,tente novamente
+
+Quantos elementos deseja criar? Número fora do limite permitido
+
+Quantos elementos deseja criar? 
+Os elementos são numerados de 0 a 3
+
+Quantas ligações deseja realizar? Quantidade inválida,digite um número inteiro não negativo
+
+Quantas ligações deseja realizar? 
+LIGAÇÕES:
+
+Digite dois elementos separados por espaço (Ex.: 0 1):
+
+Ligação 1 de 3: Grupos restantes: 3
+
+Ligação 2 de 3: Ligação inválida,digite elementos entre 0 e 3
+
+Ligação 2 de 3: Ligação inválida,digite elementos entre 0 e 3
+
+Ligação 2 de 3: Entrada inválida,digite dois números inteiros
+
+Ligação 2 de 3: Entrada inválida,informe dois elementos
+
+Ligação 2 de 3: Entrada inválida,informe apenas dois elementos
+
+Ligação 2 de 3: Entrada inválida,digite apenas números inteiros
+
+Ligação 2 de 3: Entrada inválida,tente novamente
+
+Ligação 2 de 3: Grupos restantes: 2
+
+Ligação 3 de 3: Os elementos já pertencem ao mesmo grupo
+Grupos restantes: 2
+
+CONSULTAS:
+
+Quantas consultas deseja realizar? Quantidade inválida,digite um número inteiro não negativo
+
+Quantas consultas deseja realizar? 
+Digite dois elementos para verificar a conectividade
+
+Consulta 1 de 3: Resultado: Conectados
+
+Consulta 2 de 3: Resultado: Não conectados
+
+Consulta 3 de 3: Consulta inválida,digite elementos entre 0 e 3
+
+Consulta 3 de 3: Consulta inválida,digite elementos entre 0 e 3
+
+Consulta 3 de 3: Entrada inválida,digite dois números inteiros
+
+Consulta 3 de 3: Entrada inválida,informe dois elementos
+
+Consulta 3 de 3: Entrada inválida,informe apenas dois elementos
+
+Consulta 3 de 3: Entrada inválida,digite apenas números inteiros
+
+Consulta 3 de 3: Entrada inválida,tente novamente
+
+Consulta 3 de 3: Resultado: Conectados
+
+Total de elementos: 4
+Total de grupos: 2
+
+Programa finalizado

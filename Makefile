@@ -15,11 +15,17 @@ test: uf
 	@set -e; \
 	saida=$$(mktemp); \
 	trap 'rm -f "$$saida"' EXIT; \
-	for entrada in tests/entrada*.txt; do \
-		esperada=tests/saida$${entrada#tests/entrada}; \
+	for entrada in tests/*-normal-entrada.txt; do \
+		esperada=$${entrada%-entrada.txt}-saida.txt; \
 		./uf < "$$entrada" > "$$saida"; \
 		diff -u "$$esperada" "$$saida"; \
-		printf '%s OK\n' "$$entrada"; \
+		printf '%s OK (normal)\n' "$$entrada"; \
+	done; \
+	for entrada in tests/*-interativo-entrada.txt; do \
+		esperada=$${entrada%-entrada.txt}-saida.txt; \
+		./uf --interativo < "$$entrada" > "$$saida"; \
+		diff -u "$$esperada" "$$saida"; \
+		printf '%s OK (interativo)\n' "$$entrada"; \
 	done
 
 clean:

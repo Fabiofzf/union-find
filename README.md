@@ -30,7 +30,7 @@ O programa solicita a quantidade de elementos, a quantidade de ligações, cada 
 Para utilizar o formato original, sem mensagens explicativas, execute `./uf` ou redirecione um arquivo de texto:
 
 ```sh
-./uf < tests/entrada1.txt
+./uf < tests/01-normal-entrada.txt
 ```
 
 Para comparar as saídas dos exemplos em `tests/` com os arquivos esperados, execute `make test`.
