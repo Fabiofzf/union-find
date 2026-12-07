@@ -104,3 +104,14 @@ int uf_quantidade_grupos(const UnionFind *uf)
     }
     return uf->grupos;
 }
+
+int uf_conectados(UnionFind *uf, int a, int b)
+{
+    int raiz_a = uf_find(uf, a);
+    int raiz_b = uf_find(uf, b);
+    if (raiz_a < 0 || raiz_b < 0) {
+        return -1;
+    }
+
+    return raiz_a == raiz_b;
+}
