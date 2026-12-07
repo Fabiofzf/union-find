@@ -73,3 +73,34 @@ int uf_find(UnionFind *uf, int elemento)
 
     return raiz;
 }
+
+int uf_unir(UnionFind *uf, int a, int b)
+{
+    int raiz_a = uf_find(uf, a);
+    int raiz_b = uf_find(uf, b);
+    if (raiz_a < 0 || raiz_b < 0) {
+        return -1;
+    }
+    if (raiz_a == raiz_b) {
+        return 0;
+    }
+
+    if (uf->tamanhos[raiz_a] < uf->tamanhos[raiz_b]) {
+        int temporaria = raiz_a;
+        raiz_a = raiz_b;
+        raiz_b = temporaria;
+    }
+
+    uf->pais[raiz_b] = raiz_a;
+    uf->tamanhos[raiz_a] += uf->tamanhos[raiz_b];
+    uf->grupos--;
+    return 1;
+}
+
+int uf_quantidade_grupos(const UnionFind *uf)
+{
+    if (uf == NULL) {
+        return -1;
+    }
+    return uf->grupos;
+}
