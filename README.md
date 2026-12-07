@@ -19,7 +19,15 @@ Na raiz do repositório, compile com GCC.
 gcc -Wall -Wextra -std=c11 -Iinclude src/main.c src/union_find.c -o uf
 ```
 
-O comando `make` também gera o executável `uf`. Após compilar, execute `./uf` e digite a entrada, ou redirecione um arquivo de texto.
+O comando `make` também gera o executável `uf`. Após compilar, utilize o modo interativo para receber instruções no terminal:
+
+```sh
+./uf --interativo
+```
+
+O programa solicita a quantidade de elementos, a quantidade de ligações, cada par de elementos e, por fim, a quantidade de consultas e seus pares. Após cada ligação, informa quantos grupos restam; após cada consulta, informa se os elementos estão conectados. Os elementos são numerados de `0` a `N-1`. Em caso de entrada inválida, encerra com uma mensagem de erro.
+
+Para utilizar o formato original, sem mensagens explicativas, execute `./uf` ou redirecione um arquivo de texto:
 
 ```sh
 ./uf < tests/entrada1.txt
@@ -38,7 +46,7 @@ Use números inteiros não negativos. Se `M` ou `Q` for zero, pule os pares daqu
 
 ## Formato da saída
 
-Após cada ligação, o programa imprime o número de grupos em uma linha. Depois, imprime `sim` para cada consulta em que os elementos estão no mesmo grupo e `nao` quando estão em grupos diferentes.
+No modo original (sem `--interativo`), após cada ligação, o programa imprime o número de grupos em uma linha. Depois, imprime `sim` para cada consulta em que os elementos estão no mesmo grupo e `nao` quando estão em grupos diferentes.
 
 ## Exemplo
 
