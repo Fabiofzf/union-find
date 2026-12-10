@@ -1,11 +1,16 @@
-# Union-Find em C
+# Union-Find — Conjuntos disjuntos
 
-| | |
-| --- | --- |
 | Nome | Fábio de Souza Ferraz Filho |
+| --- | --- |
 | Matrícula | 00 |
 | Disciplina | Estrutura de Dados 1 |
 | Algoritmo | Union-Find (conjuntos disjuntos), com união por tamanho e compressão de caminho |
+
+## Vídeo da apresentação
+
+[Assista ao vídeo da apresentação](INSIRA_O_LINK_AQUI)
+
+## Sobre o algoritmo
 
 Cada elemento começa em seu próprio grupo. Ao ligar dois grupos distintos, a raiz do menor passa a apontar para a raiz do maior. A operação `uf_find` redireciona os elementos visitados para a raiz, encurtando o caminho para as próximas buscas. Ligações repetidas ou entre elementos do mesmo grupo preservam a contagem.
 
@@ -13,9 +18,9 @@ O TAD usa `O(N)` de memória e a inicialização leva `O(N)` de tempo. Depois da
 
 ## Compilar e executar
 
-Na raiz do repositório, compile com GCC.
+Na raiz do repositório, compile com GCC:
 
-```sh
+```bash
 gcc -Wall -Wextra -std=c11 -Iinclude src/main.c src/union_find.c -o uf
 ```
 
@@ -25,7 +30,7 @@ O comando `make` também gera o executável `uf`.
 
 Para executar o programa com instruções no terminal:
 
-```sh
+```bash
 ./uf --interativo
 ```
 
@@ -59,13 +64,13 @@ Ao final de uma execução completa, são apresentados o total de elementos e o 
 
 Para utilizar o formato original, sem mensagens explicativas, execute:
 
-```sh
+```bash
 ./uf
 ```
 
 Também é possível redirecionar um arquivo de texto:
 
-```sh
+```bash
 ./uf < tests/01-normal-entrada.txt
 ```
 
@@ -91,6 +96,8 @@ Depois, imprime `sim` para cada consulta em que os elementos estão no mesmo gru
 No modo interativo, são apresentadas mensagens explicativas para cada operação.
 
 ## Exemplo
+
+As cinco ligações deste exemplo correspondem à sequência demonstrada nos diagramas da apresentação. Em seguida, são realizadas três consultas de conectividade.
 
 Entrada:
 
@@ -126,7 +133,7 @@ O projeto possui quatro testes, sendo dois para o modo normal e dois para o modo
 
 Para executar todos os testes:
 
-```sh
+```bash
 make test
 ```
 
@@ -134,14 +141,14 @@ Para executar individualmente:
 
 ### Modo normal
 
-```sh
+```bash
 ./uf < tests/01-normal-entrada.txt
 ./uf < tests/02-normal-entrada.txt
 ```
 
 ### Modo interativo
 
-```sh
+```bash
 ./uf --interativo < tests/03-interativo-entrada.txt
 ./uf --interativo < tests/04-interativo-entrada.txt
 ```
