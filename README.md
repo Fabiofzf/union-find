@@ -4,7 +4,7 @@
 | --- | --- |
 | Matrícula | 20250018539 |
 | Disciplina | Estrutura de Dados 1 |
-| Algoritmo | Union-Find (conjuntos disjuntos), com união por tamanho e compressão de caminho |
+| Algoritmo | Union-Find (conjuntos disjuntos)|
 
 ## Vídeo da apresentação
 
