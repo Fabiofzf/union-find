@@ -3,7 +3,7 @@
 | | |
 | --- | --- |
 | Nome | Fábio de Souza Ferraz Filho |
-| Matrícula | 20250018539 |
+| Matrícula | 00 |
 | Disciplina | Estrutura de Dados 1 |
 | Algoritmo | Union-Find (conjuntos disjuntos), com união por tamanho e compressão de caminho |
 
