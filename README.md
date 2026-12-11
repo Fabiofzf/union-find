@@ -21,8 +21,10 @@ O TAD usa `O(N)` de memória e a inicialização leva `O(N)` de tempo. Depois da
 Na raiz do repositório, compile com GCC:
 
 ```bash
-gcc -Wall -Wextra -std=c11 -Iinclude src/main.c src/union_find.c -o uf
+gcc -Wall -Wextra -std=c11 src/main.c src/union_find.c -o uf
 ```
+
+Os dois arquivos em `src/` usam o caminho relativo `../include/union_find.h` para localizar o cabeçalho.
 
 O comando `make` também gera o executável `uf`.
 

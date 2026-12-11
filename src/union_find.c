@@ -1,4 +1,4 @@
-#include "union_find.h"
+#include "../include/union_find.h"
 
 #include <stdint.h>
 #include <stdlib.h>
