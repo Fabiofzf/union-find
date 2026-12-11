@@ -8,7 +8,7 @@
 
 ## Vídeo da apresentação
 
-https://youtu.be/AITfg4pHoqk
+https://youtu.be/aRtXdDjhjIA
 
 ## Sobre o algoritmo
 
